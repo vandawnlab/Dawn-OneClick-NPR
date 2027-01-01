@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "dawn_ink"
+version = "0.11.0"
+name = "Dawn的一键三渲二"
+tagline = "Reversible cel shading for characters and environments"
+maintainer = "Dawn Ink"
+type = "add-on"
+tags = ["Material", "Render", "3D View"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+network = "Send approved reference images to OpenAI for pixel turnarounds"
+files = "Read and save profiles, maps, sprites, previews and batches"
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "*.zip"]

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+/dawn_ink/** -text
+/LICENSE -text
+*.zip binary
+*.pdf binary
+*.html -text
